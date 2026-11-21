@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<!--
+  Preamble（本輪更新紀錄）
+  - 本輪僅做資料更新：講師頭銜刪除成立年份括號、第二組織頭銜簡化為「大台南南區 執行董事」、
+    演說資歷改為超過26年／逾6,000場；巨型指標同步為 26+ 年、6,000+ 場（100,000+ 人不變）。
+  - 網頁講師區與內嵌 600px EDM 原始碼同步更新；680px 全螢幕檢視與預覽共用同一份 #edm-source，自動一致。
+  - EDM 海報換新為 v2（5xKc9fpOCt9dAtEI.png），舊 URL 已全數移除（含燈箱）。
+  - 版式、配色、字級、動效、表單與導覽行為全部沿用，未新增任何文字或裝飾；行長縮短由現有 CSS 自然吸收。
+  - 講師區副標「二十餘年」語意涵蓋 26 年，非本輪指定改動範圍，依 brief 保留原字。
+-->
+<html lang="zh-Hant-TW" data-lvt-canonical="1"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《高手都在用的行銷策略》｜大樹教育顧問 實戰行銷專題講座</title>
+<meta name="description" content="讀懂客戶心理，運用溝通與影響力提升銷售力。116/01/07(四)14:00~15:00，優雅客台北松江南京創業空間。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas-w:1440px;
+  --header-h:72px;
+  --hero-h:760px;
+  --bg:#0B0D11;
+  --bg-alt:#13161C;
+  --bg-deep:#0F141C;
+  --surface:#131720;
+  --panel:#181E29;
+  --fg:#F5F2EB;
+  --muted:#A3ACB9;
+  --accent:#D4AF37;
+  --accent-soft:rgba(212,175,55,.22);
+  --accent-dim:rgba(212,175,55,.12);
+  --accent-2:#2563EB;
+  --accent-2-soft:rgba(37,99,235,.16);
+  --accent-2-line:rgba(37,99,235,.35);
+  --on-accent:#14100A;
+  --line:rgba(255,255,255,.08);
+  --accent-hi:#E3C766;
+  --accent-faint:rgba(212,175,55,.08);
+  --glow-soft:rgba(212,175,55,.22);
+  --glow-strong:rgba(212,175,55,.32);
+  --header-bg:rgba(11,13,17,.92);
+  --badge-bg:rgba(11,13,17,.86);
+  --overlay-bg:rgba(5,6,9,.94);
+  --scrim-mid:rgba(11,13,17,.34);
+  --error:#B4552D;
+  --scrim-a:rgba(11,13,17,.96);
+  --scrim-b:rgba(11,13,17,.72);
+  --scrim-c:rgba(11,13,17,0);
+  --font-serif:"Noto Serif TC","Playfair Display",serif;
+  --font-display:"Playfair Display","Noto Serif TC",serif;
+  --font-sans:"Plus Jakarta Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --fs-hero:clamp(34px,3.9vw,54px);
+  --fs-h2:clamp(26px,2.8vw,38px);
+  --fs-h3:24px;
+  --fs-body:16.5px;
+  --fs-cap:13.5px;
+  --radius:2px;
+  --wrap:1240px;
+  --edm-preview-w:600px;
+  --edm-mode-w:680px;
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-sans);font-size:var(--fs-body);line-height:1.75;overflow-wrap:anywhere;line-break:strict;-webkit-font-smoothing:antialiased}
+img,video,svg{display:block;max-width:100%}
+h1,h2,h3,h4,p,ul,figure{margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+input,textarea,select{font:inherit}
+section{scroll-margin-top:calc(var(--header-h) + 16px)}
+.wrap{width:min(var(--wrap),calc(100% - 96px));max-width:var(--canvas-w);margin-inline:auto}
+@media(max-width:760px){.wrap{width:calc(100% - 40px)}}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:60;height:var(--header-h);background:var(--header-bg);backdrop-filter:blur(12px);border-bottom:1px solid var(--accent-soft)}
+.site-header .wrap{height:100%;display:flex;align-items:center;gap:28px;width:min(1360px,calc(100% - 48px))}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--font-serif);font-weight:700;font-size:17px;letter-spacing:.04em;white-space:nowrap}
+.brand-mark{width:30px;height:30px;flex:none;border:1px solid var(--accent);display:grid;place-items:center;color:var(--accent);font-family:var(--font-display);font-size:15px}
+.brand .divider{color:var(--accent);font-weight:400;margin-inline:2px}
+.main-nav{display:flex;gap:26px;margin-left:auto}
+.main-nav a{font-size:14px;color:var(--muted);letter-spacing:.08em;padding:6px 0;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--fg);border-color:var(--accent)}
+.header-actions{display:flex;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:var(--radius);border:1px solid transparent;font-weight:600;letter-spacing:.06em;transition:transform .18s,box-shadow .18s,background .18s,color .18s;white-space:nowrap}
+.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.btn-gold{background:linear-gradient(180deg,var(--accent-hi),var(--accent));color:var(--on-accent);box-shadow:0 6px 20px var(--glow-soft)}
+.btn-gold:hover{transform:translateY(-1px);box-shadow:0 10px 26px var(--glow-strong)}
+.btn-ghost{background:transparent;color:var(--fg);border-color:var(--accent-soft)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-sm{height:42px;padding:0 18px;font-size:13.5px}
+.btn-lg{height:54px;padding:0 30px;font-size:16px}
+@media(max-width:1180px){.main-nav{display:none}.brand{font-size:15px}}
+@media(max-width:760px){.header-actions .btn-ghost{display:none}.site-header .wrap{width:calc(100% - 32px);gap:12px}.brand .brand-sub{display:none}.brand .divider{display:none}.btn-sm{padding:0 14px}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;height:var(--hero-h);overflow:hidden;background:var(--bg)}
+.hero-media{position:absolute;inset:0;overflow:hidden}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:right center}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(90deg,var(--scrim-a) 0%,var(--scrim-b) 38%,var(--scrim-mid) 52%,var(--scrim-c) 66%)}
+.hero-scrim::after{content:"";position:absolute;inset:auto 0 0 0;height:180px;background:linear-gradient(180deg,var(--scrim-c),var(--bg))}
+.hero-inner{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center}
+.hero-copy{width:55%;max-width:660px;padding-block:40px}
+.hero-tag{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--accent-soft);background:var(--accent-faint);color:var(--accent);font-size:var(--fs-cap);letter-spacing:.14em;font-weight:600;padding:8px 18px;border-radius:999px}
+.hero-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+.hero h1{font-family:var(--font-serif);font-weight:700;font-size:var(--fs-hero);line-height:1.2;margin-top:26px;letter-spacing:.02em;text-wrap:balance}
+.hero-sub{font-family:var(--font-serif);font-size:clamp(17px,1.6vw,22px);color:var(--accent);margin-top:16px;line-height:1.5;letter-spacing:.06em}
+.hero-lead{color:var(--muted);margin-top:18px;max-width:560px;font-size:16px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:0;margin-top:26px;border-block:1px solid var(--accent-soft)}
+.hero-fact{display:flex;align-items:center;gap:12px;padding:14px 26px 14px 0}
+.hero-fact + .hero-fact{padding-left:26px;border-left:1px solid var(--accent-soft)}
+.hero-fact svg{flex:none;color:var(--accent)}
+.hero-fact .k{font-size:12px;color:var(--muted);letter-spacing:.12em;display:block;line-height:1.4}
+.hero-fact .v{font-size:15px;font-weight:600;color:var(--fg);font-variant-numeric:tabular-nums;line-height:1.5}
+.hero-ctas{display:flex;gap:16px;margin-top:30px;flex-wrap:wrap}
+@media(max-width:980px){.hero{height:auto;min-height:640px}.hero-copy{width:100%;max-width:none;padding:56px 0 300px}.hero-media{height:520px;top:auto;bottom:0}.hero-media img{object-position:72% top}.hero-scrim{background:linear-gradient(180deg,var(--scrim-a) 0%,var(--scrim-a) 62%,var(--scrim-b) 76%,var(--scrim-c) 96%)}.hero-facts{flex-direction:column}.hero-fact{padding:12px 0}.hero-fact + .hero-fact{padding-left:0;border-left:none;border-top:1px solid var(--accent-soft)}}
+
+/* ---------- shared section chrome ---------- */
+.section{padding:96px 0}
+.sec-head{margin-bottom:56px}
+.sec-kicker{font-family:var(--font-display);color:var(--accent);font-size:14px;letter-spacing:.32em;text-transform:uppercase;font-weight:600;display:flex;align-items:center;gap:14px}
+.sec-kicker::after{content:"";height:1px;width:72px;background:var(--accent-soft);flex:none}
+.sec-title{font-family:var(--font-serif);font-weight:700;font-size:var(--fs-h2);line-height:1.3;margin-top:14px;text-wrap:balance}
+.sec-sub{color:var(--muted);margin-top:12px;font-size:16px}
+
+/* ---------- compare ---------- */
+.compare{background:var(--bg-alt);border-block:1px solid var(--line)}
+.compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line)}
+.compare-col{padding:44px 46px}
+.compare-col + .compare-col{border-left:1px solid var(--accent-soft)}
+.compare-col.win{background:linear-gradient(180deg,var(--accent-dim),transparent 62%)}
+.compare-label{display:inline-flex;align-items:center;gap:10px;font-size:var(--fs-cap);letter-spacing:.16em;font-weight:600;color:var(--muted);border:1px solid var(--line);padding:6px 14px}
+.compare-col.win .compare-label{color:var(--accent);border-color:var(--accent-soft)}
+.compare-col h3{font-family:var(--font-serif);font-size:22px;margin-top:18px;font-weight:700}
+.compare-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:18px}
+.compare-list li{display:flex;gap:14px;color:var(--muted);font-size:15.5px;line-height:1.7}
+.compare-col.win .compare-list li{color:var(--fg)}
+.compare-list .tick{flex:none;width:22px;height:22px;margin-top:4px;color:var(--muted);opacity:.75}
+.compare-col.win .tick{color:var(--accent);opacity:1}
+.compare-arrow{display:flex;align-items:center;gap:14px;margin-top:34px;color:var(--accent);font-size:var(--fs-cap);letter-spacing:.2em;font-weight:600}
+.compare-arrow::before,.compare-arrow::after{content:"";height:1px;background:var(--accent-soft);flex:1 1 40px;min-width:24px}
+@media(max-width:880px){.compare-grid{grid-template-columns:1fr}.compare-col + .compare-col{border-left:none;border-top:1px solid var(--accent-soft)}.compare-col{padding:32px 26px}}
+
+/* ---------- outline steps ---------- */
+.outline{background:var(--bg)}
+.steps{display:grid;gap:0;border-top:1px solid var(--line)}
+.step{display:grid;grid-template-columns:200px 320px 1fr;gap:40px;align-items:start;padding:40px 0;border-bottom:1px solid var(--line);position:relative}
+.step:nth-child(even){padding-left:64px}
+.step:nth-child(odd){padding-right:64px}
+.step-num{font-family:var(--font-display);font-style:italic;font-weight:600;font-size:56px;line-height:1;color:var(--accent);position:relative}
+.step-num small{display:block;font-style:normal;font-family:var(--font-sans);font-size:11.5px;font-weight:500;letter-spacing:.28em;color:var(--muted);margin-top:12px}
+.step-title h3{font-family:var(--font-serif);font-weight:700;font-size:var(--fs-h3);line-height:1.4}
+.step-title .en{font-family:var(--font-display);color:var(--muted);opacity:.7;font-size:13px;letter-spacing:.18em;margin-top:6px;text-transform:uppercase}
+.step-body p{color:var(--muted);font-size:15.5px}
+.step-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.micro-tag{font-size:12.5px;letter-spacing:.08em;color:var(--fg);background:var(--accent-2-soft);border:1px solid var(--accent-2-line);padding:4px 12px;border-radius:999px}
+.micro-tag.gold{background:var(--accent-dim);border-color:var(--accent-soft);color:var(--accent)}
+.step-visual{margin-top:16px;display:flex;align-items:center;gap:6px}
+.step-visual .seg{height:4px;background:var(--accent-soft)}
+.step-visual .seg.on{background:var(--accent)}
+.step::before{content:"";position:absolute;left:0;top:40px;bottom:40px;width:1px;background:transparent}
+.step:nth-child(even)::before{background:var(--accent-soft)}
+@media(max-width:1080px){.step{grid-template-columns:130px 1fr;gap:24px}.step-body{grid-column:2}.step:nth-child(even){padding-left:28px}.step:nth-child(odd){padding-right:0}}
+@media(max-width:640px){.step{grid-template-columns:1fr;gap:14px;padding:32px 0}.step-body{grid-column:auto}.step:nth-child(even){padding-left:0}.step-num{font-size:44px}}
+
+/* ---------- speaker ---------- */
+.speaker{background:var(--bg-deep);border-block:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--accent-soft);margin-bottom:64px}
+.stat{padding:34px 30px;text-align:center;position:relative}
+.stat + .stat{border-left:1px solid var(--accent-soft)}
+.stat .n{font-family:var(--font-display);font-weight:700;font-size:clamp(34px,3.4vw,52px);color:var(--accent);line-height:1.1;font-variant-numeric:tabular-nums}
+.stat .n .unit{font-family:var(--font-serif);font-size:.42em;margin-left:6px;font-weight:600}
+.stat .d{color:var(--muted);font-size:var(--fs-cap);letter-spacing:.12em;margin-top:10px}
+.speaker-grid{display:grid;grid-template-columns:42% 1fr;gap:56px;align-items:start}
+.portrait{position:relative;border:1px solid var(--accent-soft);padding:10px;background:var(--surface)}
+.portrait-frame{width:100%;height:560px;overflow:hidden;position:relative}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:75% center}
+.portrait::after{content:"";position:absolute;inset:-8px auto auto -8px;width:56px;height:56px;border-top:1px solid var(--accent);border-left:1px solid var(--accent)}
+.portrait-badge{position:absolute;left:22px;bottom:22px;background:var(--badge-bg);border:1px solid var(--accent-soft);border-left:3px solid var(--accent);padding:10px 18px;font-family:var(--font-serif);font-weight:600;font-size:15px;letter-spacing:.06em}
+.speaker-info h3{font-family:var(--font-serif);font-size:26px;font-weight:700}
+.speaker-info .role-line{color:var(--accent);font-size:var(--fs-cap);letter-spacing:.18em;margin-top:8px;font-weight:600}
+.title-list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.title-list li{display:flex;gap:12px;font-size:16.5px}
+.title-list li::before{content:"•";color:var(--accent)}
+.speaker-block{margin-top:28px;border-top:1px solid var(--line);padding-top:24px}
+.speaker-block .label{font-size:var(--fs-cap);letter-spacing:.16em;color:var(--accent);font-weight:600;margin-bottom:10px}
+.speaker-block p{color:var(--muted);font-size:15.5px}
+.topic-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.topic-tag{border:1px solid var(--accent-soft);color:var(--fg);background:var(--accent-faint);padding:6px 16px;border-radius:999px;font-size:13.5px;letter-spacing:.06em}
+@media(max-width:980px){.speaker-grid{grid-template-columns:1fr}.portrait-frame{height:480px}.stats{grid-template-columns:1fr}.stat + .stat{border-left:none;border-top:1px solid var(--accent-soft)}}
+
+/* ---------- event & signup ---------- */
+.event{background:var(--bg-alt);border-top:1px solid var(--line)}
+.event-grid{display:grid;grid-template-columns:46% 1fr;gap:56px;align-items:start}
+.info-card{border:1px solid var(--accent-soft);background:var(--surface)}
+.info-card .head{padding:22px 30px;border-bottom:1px solid var(--accent-soft);font-family:var(--font-serif);font-weight:700;font-size:20px;display:flex;align-items:center;gap:12px}
+.info-card .head::before{content:"";width:8px;height:8px;background:var(--accent);transform:rotate(45deg)}
+.info-row{display:flex;gap:16px;padding:22px 30px;border-bottom:1px solid var(--line)}
+.info-row:last-child{border-bottom:none}
+.info-row svg{flex:none;color:var(--accent);margin-top:4px}
+.info-row .k{font-size:12.5px;color:var(--muted);letter-spacing:.14em;line-height:1.5}
+.info-row .v{font-size:16.5px;font-weight:600;line-height:1.6;font-variant-numeric:tabular-nums}
+.info-row .hint{font-size:13.5px;color:var(--muted);margin-top:4px}
+.info-note{margin-top:20px;font-size:13.5px;color:var(--muted);letter-spacing:.06em;display:flex;gap:10px;align-items:flex-start}
+.info-note svg{flex:none;color:var(--accent-2);margin-top:3px}
+.signup{border:1px solid var(--line);background:var(--panel);padding:38px 40px}
+.signup h3{font-family:var(--font-serif);font-size:24px;font-weight:700}
+.signup .sub{color:var(--muted);font-size:14.5px;margin-top:8px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1 / -1}
+.field label{font-size:13px;letter-spacing:.1em;color:var(--muted);font-weight:500}
+.field label .req{color:var(--accent);margin-left:4px}
+.field input,.field textarea{background:var(--bg);border:1px solid var(--line);color:var(--fg);padding:12px 14px;border-radius:var(--radius);transition:border-color .2s;width:100%}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--accent)}
+.field textarea{resize:vertical;min-height:88px}
+.signup .btn-lg{width:100%;margin-top:24px}
+.signup .privacy{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px;letter-spacing:.04em}
+.form-success{display:none;text-align:center;padding:40px 10px}
+.form-success.show{display:block}
+.form-success .ring{width:72px;height:72px;border-radius:50%;border:1px solid var(--accent);display:grid;place-items:center;margin:0 auto 22px;color:var(--accent);background:var(--accent-dim)}
+.form-success h4{font-family:var(--font-serif);font-size:24px;font-weight:700}
+.form-success p{color:var(--muted);margin-top:12px;font-size:15px}
+.form-success .echo{margin-top:20px;border:1px solid var(--accent-soft);padding:16px 22px;font-size:14.5px;color:var(--fg);display:inline-block;text-align:left;line-height:1.9}
+@media(max-width:980px){.event-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.signup{padding:28px 22px}}
+
+/* ---------- EDM center ---------- */
+.edm-center{background:var(--bg);border-top:1px solid var(--line)}
+.edm-grid{display:grid;grid-template-columns:40% 1fr;gap:48px;align-items:start}
+.poster-box{border:1px solid var(--accent-soft);background:var(--surface);padding:12px;position:relative}
+.poster-frame{width:100%;aspect-ratio:3/4;overflow:hidden;cursor:zoom-in;background:var(--bg)}
+.poster-frame img{width:100%;height:100%;object-fit:contain}
+.poster-cap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 6px 4px;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.poster-cap .zoom-hint{display:inline-flex;gap:6px;align-items:center;color:var(--accent)}
+.edm-panel{border:1px solid var(--line);background:var(--surface)}
+.edm-toolbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;border-bottom:1px solid var(--line)}
+.edm-toolbar .t{font-size:var(--fs-cap);letter-spacing:.14em;color:var(--muted);font-weight:600;margin-right:auto}
+.copy-status{font-size:12.5px;color:var(--accent);letter-spacing:.06em;min-height:1.4em}
+.edm-stage{padding:24px;display:flex;justify-content:center;background:var(--bg-alt)}
+.edm-stage iframe{width:var(--edm-preview-w);max-width:100%;height:1560px;border:1px solid var(--accent-soft);background:var(--bg);display:block}
+.edm-foot{padding:14px 20px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);letter-spacing:.04em}
+@media(max-width:1080px){.edm-grid{grid-template-columns:1fr}.poster-box{max-width:460px;margin-inline:auto;width:100%}}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--bg-deep);border-top:1px solid var(--accent-soft);padding:36px 0}
+.site-footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.site-footer .f-brand{font-family:var(--font-serif);color:var(--fg);font-weight:600}
+
+/* ---------- EDM mode overlay ---------- */
+.edm-mode{position:fixed;inset:0;z-index:100;background:var(--overlay-bg);display:none;flex-direction:column}
+.edm-mode.open{display:flex}
+.edm-mode-bar{height:var(--header-h);flex:none;display:flex;align-items:center;gap:14px;padding:0 24px;border-bottom:1px solid var(--accent-soft);background:var(--bg)}
+.edm-mode-bar .t{font-family:var(--font-serif);font-weight:700;font-size:16px;margin-right:auto}
+.edm-mode-bar .w{font-size:12.5px;color:var(--muted);letter-spacing:.1em}
+.edm-mode-scroll{flex:1;overflow:auto;padding:28px 16px 48px}
+.edm-mode-scroll iframe{width:var(--edm-mode-w);max-width:calc(100% - 32px);height:100%;min-height:1200px;border:1px solid var(--accent-soft);background:var(--bg);display:block;margin-inline:auto}
+@media(max-width:760px){.edm-mode-bar{padding:0 12px;gap:8px}.edm-mode-bar .w{display:none}}
+
+/* ---------- poster lightbox ---------- */
+.lightbox{position:fixed;inset:0;z-index:120;background:var(--overlay-bg);display:none;align-items:center;justify-content:center;padding:32px;cursor:zoom-out}
+.lightbox.open{display:flex}
+.lightbox img{max-height:92vh;max-width:min(760px,94vw);width:auto;border:1px solid var(--accent-soft)}
+.lightbox .close{position:absolute;top:18px;right:22px;background:transparent;border:1px solid var(--accent-soft);color:var(--fg);width:44px;height:44px;font-size:18px;border-radius:50%}
+.lightbox .dl{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--muted);letter-spacing:.08em}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="site-header" data-lvt-eid="dcaae7c771">
+  <div class="wrap" data-lvt-eid="69ac4712ad">
+    <a class="brand" href="#top" aria-label="回到頂端" data-lvt-eid="de7cf2bdde">
+      <span class="brand-mark" data-lvt-eid="6cfdf26338">樹</span>
+      <span data-lvt-eid="7e4822dd70">大樹教育顧問<span class="divider" data-lvt-eid="90f7c7875a">｜</span><span class="brand-sub" data-lvt-eid="5d53766512">實戰行銷講座</span></span>
+    </a>
+    <nav class="main-nav" aria-label="頁面導覽" data-lvt-eid="ef9791cfb0">
+      <a href="#pain" data-lvt-eid="a0442110ce">核心痛點</a>
+      <a href="#outline" data-lvt-eid="3edb8d4aad">講座大綱</a>
+      <a href="#speaker" data-lvt-eid="1913382c08">講師介紹</a>
+      <a href="#event" data-lvt-eid="299142b17a">活動資訊</a>
+    </nav>
+    <div class="header-actions" data-lvt-eid="1f85d62f44">
+      <button class="btn btn-ghost btn-sm" id="btn-edm-mode" type="button" data-lvt-eid="b4732e852a">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" data-lvt-eid="eb5479f174"><rect x="3" y="5" width="18" height="14" rx="1" data-lvt-eid="51960f187f"></rect><path d="M3 7l9 6 9-6" data-lvt-eid="53181c41c1"></path></svg>
+        EDM 電子報視圖
+      </button>
+      <a class="btn btn-gold btn-sm" href="#signup" data-lvt-eid="4df8dd951e">立即報名席次</a>
+    </div>
+  </div>
+</header>
+
+<main id="top" data-lvt-eid="e740cf45e0">
+
+  <!-- Section 1 · Hero -->
+  <section class="hero" aria-label="講座主視覺" data-lvt-eid="877902bd8d">
+    <div class="hero-media" data-lvt-eid="1b70e136b4">
+      <img src="images/img2.webp" alt="講師商務形象主視覺：深色建築光影空間中的專業講師" data-lvt-eid="346de07c90">
+    </div>
+    <div class="hero-scrim" aria-hidden="true" data-lvt-eid="52b15efcc5"></div>
+    <div class="hero-inner wrap" data-lvt-eid="6842962980">
+      <div class="hero-copy" data-lvt-eid="a79068bf53">
+        <span class="hero-tag" data-lvt-eid="d6bdf79ba8">EXECUTIVE SALES SEMINAR · 實戰行銷專題講座</span>
+        <h1 data-lvt-eid="9614ddfb5d">《高手都在用的行銷策略》</h1>
+        <p class="hero-sub" data-lvt-eid="89a3ad11cd">讀懂客戶心理，運用溝通與影響力提升銷售力</p>
+        <p class="hero-lead" data-lvt-eid="d792533a03">為什麼頂尖業務不靠話術推銷，客戶卻主動買單？從底層心理驅動力到高維影響力，60 分鐘拆解可複製的成交系統。</p>
+        <div class="hero-facts" data-lvt-eid="1e48df2c45">
+          <div class="hero-fact" data-lvt-eid="629314dcf8">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" data-lvt-eid="1b74865299"><rect x="3" y="5" width="18" height="16" rx="1" data-lvt-eid="b91b36a76d"></rect><path d="M3 10h18M8 3v4M16 3v4" data-lvt-eid="282c220bd7"></path></svg>
+            <div data-lvt-eid="3ef4f719d6"><span class="k" data-lvt-eid="a789cde8fe">日期 DATE</span><span class="v" data-lvt-eid="1ad9b0dee7">116/01/07 (四) 14:00~15:00</span></div>
+          </div>
+          <div class="hero-fact" data-lvt-eid="e8afa15246">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" data-lvt-eid="99b3c3704b"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z" data-lvt-eid="ba87b2ef23"></path><circle cx="12" cy="10" r="2.6" data-lvt-eid="bc46092933"></circle></svg>
+            <div data-lvt-eid="e058ea2c99"><span class="k" data-lvt-eid="70b2618319">地點 VENUE</span><span class="v" data-lvt-eid="e0f32c26f7">優雅客台北松江南京創業空間</span></div>
+          </div>
+        </div>
+        <div class="hero-ctas" data-lvt-eid="8f9f5adaa9">
+          <a class="btn btn-gold btn-lg" href="#signup" data-lvt-eid="1af273fa27">立即預約席次</a>
+          <a class="btn btn-ghost btn-lg" href="#outline" data-lvt-eid="7414048cd3">瀏覽講座大綱</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2 · Before / After -->
+  <section class="section compare" id="pain" data-lvt-eid="2b486e741a">
+    <div class="wrap" data-lvt-eid="4072dfff10">
+      <div class="sec-head" data-lvt-eid="ae1154fb5c">
+        <p class="sec-kicker" data-lvt-eid="12f5f70861">Why This Seminar</p>
+        <h2 class="sec-title" data-lvt-eid="80ed0b374a">從「用力推銷」到「自然成交」的思維躍遷</h2>
+        <p class="sec-sub" data-lvt-eid="d9b2e3ac20">銷售破局：為什麼你需要這堂課</p>
+      </div>
+      <div class="compare-grid" data-lvt-eid="2ce47a64d0">
+        <div class="compare-col" data-lvt-eid="3f65521653">
+          <span class="compare-label" data-lvt-eid="4594682da5">BEFORE ｜ 傳統銷售困境</span>
+          <h3 data-lvt-eid="40e35432d1">用力推銷，卻離成交越來越遠</h3>
+          <ul class="compare-list" data-lvt-eid="79d02181dc">
+            <li data-lvt-eid="2b034ccbc4"><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" data-lvt-eid="a5bdf3d482"><path d="M6 6l12 12M18 6L6 18" data-lvt-eid="e968ad076d"></path></svg>只談產品規格卻忽略客戶內在恐懼與渴望</li>
+            <li data-lvt-eid="70309ec179"><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" data-lvt-eid="6a43882d9a"><path d="M6 6l12 12M18 6L6 18" data-lvt-eid="6218d47455"></path></svg>用同一套話術應對所有性格的客戶</li>
+            <li data-lvt-eid="e192fee2fd"><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" data-lvt-eid="e3685b32bc"><path d="M6 6l12 12M18 6L6 18" data-lvt-eid="5c00abcd13"></path></svg>陷入價格戰與反覆跟進卻遲遲無法拍板</li>
+          </ul>
+        </div>
+        <div class="compare-col win" data-lvt-eid="504e3bff34">
+          <span class="compare-label" data-lvt-eid="ef05be8e4e">AFTER ｜ 高手行銷策略</span>
+          <h3 data-lvt-eid="ff83ac2da9">讀懂心理，讓客戶主動買單</h3>
+          <ul class="compare-list" data-lvt-eid="024f0a076c">
+            <li data-lvt-eid="61fe30305e"><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" data-lvt-eid="f4c1d3a5e6"><path d="M4 12.5l5 5L20 6.5" data-lvt-eid="cf9c01df2b"></path></svg>精準洞察客戶決策背後的兩種驅動力</li>
+            <li data-lvt-eid="c8fb4b8527"><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" data-lvt-eid="572a91e48e"><path d="M4 12.5l5 5L20 6.5" data-lvt-eid="6aa1612d9e"></path></svg>依三種溝通與四種習性量身切換對話頻率</li>
+            <li data-lvt-eid="62e5dd7c4f"><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" data-lvt-eid="f8cc1cf4bb"><path d="M4 12.5l5 5L20 6.5" data-lvt-eid="c05880f3d5"></path></svg>運用五大策略與六大影響力，讓客戶心服口服主動成交</li>
+          </ul>
+        </div>
+      </div>
+      <p class="compare-arrow" data-lvt-eid="1ddcdcbf7a">MINDSET SHIFT · 思維躍遷</p>
+    </div>
+  </section>
+
+  <!-- Section 3 · Outline -->
+  <section class="section outline" id="outline" data-lvt-eid="8254ebd81e">
+    <div class="wrap" data-lvt-eid="8f7f050341">
+      <div class="sec-head" data-lvt-eid="6148acb50c">
+        <p class="sec-kicker" data-lvt-eid="28b210ab2f">Curriculum 02–06</p>
+        <h2 class="sec-title" data-lvt-eid="17ca8fb9bf">【講座大綱】五維度建構高轉化銷售系統</h2>
+        <p class="sec-sub" data-lvt-eid="f12af6d51e">由淺入深、層層遞進的實戰框架，帶你精準掌握客戶心理脈絡</p>
+      </div>
+      <div class="steps" data-lvt-eid="42ee8651e9">
+        <article class="step" data-lvt-eid="7505e14043">
+          <div class="step-num" data-lvt-eid="c3441c25c3">02<small data-lvt-eid="b6a6551a05">DUAL DRIVE</small></div>
+          <div class="step-title" data-lvt-eid="c0fab348eb"><h3 data-lvt-eid="3651f50dc7">兩種驅動力</h3><p class="en" data-lvt-eid="c5962b6de9">Decision Engines</p>
+            <div class="step-tags" data-lvt-eid="cc5d2c05f0"><span class="micro-tag gold" data-lvt-eid="1fa691c77d">追求快樂</span><span class="micro-tag" data-lvt-eid="10d20bb00f">逃避痛苦</span></div>
+          </div>
+          <div class="step-body" data-lvt-eid="5ed556ecad"><p data-lvt-eid="43e841ffb2">解析客戶決策底層的「追求快樂」與「逃避痛苦」雙核心引擎，精準觸發購買動機。</p>
+            <div class="step-visual" aria-hidden="true" data-lvt-eid="40d1c49fe4"><span class="seg on" style="width:56px" data-lvt-eid="7846756e52"></span><span class="seg" style="width:12px" data-lvt-eid="746b09dfbf"></span><span class="seg on" style="width:56px" data-lvt-eid="856aa5060f"></span></div>
+          </div>
+        </article>
+        <article class="step" data-lvt-eid="226b4b4910">
+          <div class="step-num" data-lvt-eid="d2e0b33ca0">03<small data-lvt-eid="d1eb823293">TRI CHANNEL</small></div>
+          <div class="step-title" data-lvt-eid="9889c8dbab"><h3 data-lvt-eid="2b6f17103d">三種溝通類型</h3><p class="en" data-lvt-eid="e86a39f69a">Communication Channels</p>
+            <div class="step-tags" data-lvt-eid="ebf857c032"><span class="micro-tag" data-lvt-eid="ae87fa7b9c">視覺型</span><span class="micro-tag" data-lvt-eid="b10fcb59f6">聽覺型</span><span class="micro-tag" data-lvt-eid="a7e14f293a">感覺型</span></div>
+          </div>
+          <div class="step-body" data-lvt-eid="0d56a3a197"><p data-lvt-eid="c54dc0bca5">拆解視覺型、聽覺型、感覺型客戶的接收頻道，用對方聽得懂的語言瞬間建立信任。</p>
+            <div class="step-visual" aria-hidden="true" data-lvt-eid="3d236ef2b3"><span class="seg on" style="width:40px" data-lvt-eid="c733ba8506"></span><span class="seg" style="width:12px" data-lvt-eid="eb468573e3"></span><span class="seg on" style="width:40px" data-lvt-eid="1571bf2d62"></span><span class="seg" style="width:12px" data-lvt-eid="c829d1c4b0"></span><span class="seg on" style="width:40px" data-lvt-eid="2be33c0e0f"></span></div>
+          </div>
+        </article>
+        <article class="step" data-lvt-eid="02df7b8903">
+          <div class="step-num" data-lvt-eid="05b0bbe22a">04<small data-lvt-eid="401a735820">FOUR HABITS</small></div>
+          <div class="step-title" data-lvt-eid="86ca17ed2c"><h3 data-lvt-eid="c3dafa4e94">四種習性類型</h3><p class="en" data-lvt-eid="22b7519dfa">Behavioral Styles</p>
+            <div class="step-tags" data-lvt-eid="b011a89285"><span class="micro-tag" data-lvt-eid="205f2014d0">決策習性</span><span class="micro-tag" data-lvt-eid="0e71e5a5ea">行為風格</span><span class="micro-tag gold" data-lvt-eid="63fadb3597">抗拒點洞察</span></div>
+          </div>
+          <div class="step-body" data-lvt-eid="829c71b4af"><p data-lvt-eid="782b3dd77d">洞悉不同決策習性與行為風格，識破客戶沒說出口的顧慮與抗拒點。</p>
+            <div class="step-visual" aria-hidden="true" data-lvt-eid="b6f63e1ea0"><span class="seg on" style="width:30px" data-lvt-eid="fc7b04f587"></span><span class="seg" style="width:10px" data-lvt-eid="c4ef89258f"></span><span class="seg on" style="width:30px" data-lvt-eid="f350906682"></span><span class="seg" style="width:10px" data-lvt-eid="1e71733c49"></span><span class="seg on" style="width:30px" data-lvt-eid="a04bf00d30"></span><span class="seg" style="width:10px" data-lvt-eid="d3f5a13f47"></span><span class="seg on" style="width:30px" data-lvt-eid="5e2e397a18"></span></div>
+          </div>
+        </article>
+        <article class="step" data-lvt-eid="cc34c2c726">
+          <div class="step-num" data-lvt-eid="5317dd5694">05<small data-lvt-eid="35f8ab3806">FIVE PLAYS</small></div>
+          <div class="step-title" data-lvt-eid="6d6fa62c89"><h3 data-lvt-eid="9acbebb272">五個銷售策略</h3><p class="en" data-lvt-eid="20c5f6a87d">Closing Playbook</p>
+            <div class="step-tags" data-lvt-eid="a671ec0763"><span class="micro-tag" data-lvt-eid="39d201faca">破冰提問</span><span class="micro-tag" data-lvt-eid="982d13f033">價值錨定</span><span class="micro-tag" data-lvt-eid="400f105749">異議化解</span></div>
+          </div>
+          <div class="step-body" data-lvt-eid="d925d6823c"><p data-lvt-eid="1c7db374c7">從破冰提問、價值錨定到異議化解的五步實戰推進策略，全面拉升成交率。</p>
+            <div class="step-visual" aria-hidden="true" data-lvt-eid="1439327b9d"><span class="seg on" style="width:22px" data-lvt-eid="d2f283e714"></span><span class="seg" style="width:8px" data-lvt-eid="ffde2b86b1"></span><span class="seg on" style="width:22px" data-lvt-eid="81297ff072"></span><span class="seg" style="width:8px" data-lvt-eid="7cc95bf4f7"></span><span class="seg on" style="width:22px" data-lvt-eid="8cb46761f2"></span><span class="seg" style="width:8px" data-lvt-eid="fa2e96be04"></span><span class="seg on" style="width:22px" data-lvt-eid="2957fe2f9a"></span><span class="seg" style="width:8px" data-lvt-eid="1357704c8b"></span><span class="seg on" style="width:22px" data-lvt-eid="25368e7e98"></span></div>
+          </div>
+        </article>
+        <article class="step" data-lvt-eid="b45ff87c65">
+          <div class="step-num" data-lvt-eid="87e79783cd">06<small data-lvt-eid="72163ce442">SIX FORCES</small></div>
+          <div class="step-title" data-lvt-eid="2cc1eb410a"><h3 data-lvt-eid="5650a7eb28">六個影響力</h3><p class="en" data-lvt-eid="408fadcf20">Principles of Influence</p>
+            <div class="step-tags" data-lvt-eid="61f9a4dbf6"><span class="micro-tag gold" data-lvt-eid="d315f6f995">六大影響力原則</span><span class="micro-tag" data-lvt-eid="c9ea353d36">長期說服力</span></div>
+          </div>
+          <div class="step-body" data-lvt-eid="91816aa3e8"><p data-lvt-eid="af95540abd">活用心理學六大影響力原則，在商務談判與日常溝通中建立長期且深遠的說服力。</p>
+            <div class="step-visual" aria-hidden="true" data-lvt-eid="ebcf78d53b"><span class="seg on" style="width:18px" data-lvt-eid="56af1dce58"></span><span class="seg" style="width:8px" data-lvt-eid="27fb584030"></span><span class="seg on" style="width:18px" data-lvt-eid="4f345d5ff0"></span><span class="seg" style="width:8px" data-lvt-eid="1dd0f47e37"></span><span class="seg on" style="width:18px" data-lvt-eid="3127255fce"></span><span class="seg" style="width:8px" data-lvt-eid="fcd98f2529"></span><span class="seg on" style="width:18px" data-lvt-eid="87f7e7f58b"></span><span class="seg" style="width:8px" data-lvt-eid="1593de779e"></span><span class="seg on" style="width:18px" data-lvt-eid="6bfa2d7957"></span><span class="seg" style="width:8px" data-lvt-eid="e0d1262d23"></span><span class="seg on" style="width:18px" data-lvt-eid="3efb5a5cae"></span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <!-- Section 4 · Speaker -->
+  <section class="section speaker" id="speaker" data-lvt-eid="424365ed4c">
+    <div class="wrap" data-lvt-eid="cf8c9cc164">
+      <div class="sec-head" data-lvt-eid="79e5996022">
+        <p class="sec-kicker" data-lvt-eid="c0e6ab836f">The Speaker</p>
+        <h2 class="sec-title" data-lvt-eid="0e42e8a323">【講師介紹】權威資歷與實戰影響力</h2>
+        <p class="sec-sub" data-lvt-eid="248fa0bce4">二十餘年培訓現場淬鍊，橫跨人際、溝通到 AI 應用的全方位實戰講師</p>
+      </div>
+      <div class="stats" role="list" aria-label="講師關鍵資歷數據" data-lvt-eid="4f36cb5e4a">
+        <div class="stat" role="listitem" data-lvt-eid="a7630508f5"><div class="n" data-lvt-eid="a21e4a6bd2">26+<span class="unit" data-lvt-eid="93e3777afe">年</span></div><div class="d" data-lvt-eid="0b145805b5">投入培訓界資歷</div></div>
+        <div class="stat" role="listitem" data-lvt-eid="8d2a4048e3"><div class="n" data-lvt-eid="6a3d3f1fb7">6,000+<span class="unit" data-lvt-eid="c708f945ea">場</span></div><div class="d" data-lvt-eid="9ad36f91c4">累計演講場次</div></div>
+        <div class="stat" role="listitem" data-lvt-eid="e36b8758a6"><div class="n" data-lvt-eid="7fa23d2431">100,000+<span class="unit" data-lvt-eid="917ef65fd3">人</span></div><div class="d" data-lvt-eid="66ec550fcc">累計影響受眾</div></div>
+      </div>
+      <div class="speaker-grid" data-lvt-eid="07d9d8977e">
+        <figure class="portrait" data-lvt-eid="3efeb41cd8">
+          <div class="portrait-frame" data-lvt-eid="f974d03542">
+            <img src="images/img3.webp" alt="大樹教育顧問創辦人專業形象照" data-lvt-eid="845b5bcba6">
+          </div>
+          <figcaption class="portrait-badge" data-lvt-eid="de732b0af8">大樹教育顧問 創辦人</figcaption>
+        </figure>
+        <div class="speaker-info" data-lvt-eid="0949844edd">
+          <h3 data-lvt-eid="8f28021079">實戰派行銷與溝通講師</h3>
+          <p class="role-line" data-lvt-eid="7f52e8bbb2">FOUNDER · EXECUTIVE DIRECTOR · KEYNOTE SPEAKER</p>
+          <ul class="title-list" data-lvt-eid="78e5f6b712">
+            <li data-lvt-eid="eb572a85e1">大樹教育顧問 創辦人</li>
+            <li data-lvt-eid="b8f61cc4d8">海餅乾俱樂部 創辦人</li>
+            <li data-lvt-eid="b4652227aa">大台南南區 執行董事</li>
+          </ul>
+          <div class="speaker-block" data-lvt-eid="b12b2e6185">
+            <p data-lvt-eid="8d1ec3c85e">演說資歷：投入培訓界超過26年，演講場次逾6,000場，受眾超過十萬人，足跡遍及台灣與各地。</p>
+          </div>
+          <div class="speaker-block" data-lvt-eid="25cf0ae6b9">
+            <p data-lvt-eid="89fd132efd">授課與分享主題：人際關係、情緒管理、擁有自信、激發潛能、有效溝通、個人成長以及AI應用與品德教育等。</p>
+            <div class="topic-tags" aria-label="授課主題標籤" data-lvt-eid="08836bb2b5">
+              <span class="topic-tag" data-lvt-eid="f7dd4a4068">人際關係</span><span class="topic-tag" data-lvt-eid="9f6d3090f1">情緒管理</span><span class="topic-tag" data-lvt-eid="8fcf427175">擁有自信</span><span class="topic-tag" data-lvt-eid="d17684c008">激發潛能</span><span class="topic-tag" data-lvt-eid="ce52ec992c">有效溝通</span><span class="topic-tag" data-lvt-eid="fc2f4b77c2">個人成長</span><span class="topic-tag" data-lvt-eid="6ca7c0162d">AI應用</span><span class="topic-tag" data-lvt-eid="af03d5cbf6">品德教育</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5 · Event & Signup -->
+  <section class="section event" id="event" data-lvt-eid="a955b44e05">
+    <div class="wrap" data-lvt-eid="6080f5c89b">
+      <div class="sec-head" data-lvt-eid="5894814c43">
+        <p class="sec-kicker" data-lvt-eid="f85bd8b543">Event &amp; Registration</p>
+        <h2 class="sec-title" data-lvt-eid="3c82226189">【活動資訊】與立即報名</h2>
+        <p class="sec-sub" data-lvt-eid="5c94d880bf">本場採免費／專場席次登記制，席次有限，完成表單即預約您的專屬席位</p>
+      </div>
+      <div class="event-grid" data-lvt-eid="0479eec50c">
+        <div data-lvt-eid="6c49af641d">
+          <div class="info-card" data-lvt-eid="fd6d28949f">
+            <div class="head" data-lvt-eid="9a2be0ab8c">活動資訊</div>
+            <div class="info-row" data-lvt-eid="d653fead38">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" data-lvt-eid="63cdea2ca2"><circle cx="12" cy="12" r="9" data-lvt-eid="7163c16615"></circle><path d="M12 7v5l3.5 2" data-lvt-eid="2500591347"></path></svg>
+              <div data-lvt-eid="bca2986ee4"><div class="k" data-lvt-eid="15803177fa">時間 TIME</div><div class="v" data-lvt-eid="c3891b4884">116/01/07(四)14:00~15:00</div></div>
+            </div>
+            <div class="info-row" data-lvt-eid="2c0b808896">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" data-lvt-eid="71966062a7"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z" data-lvt-eid="8d3d5fe7b4"></path><circle cx="12" cy="10" r="2.6" data-lvt-eid="ba3a8cf95b"></circle></svg>
+              <div data-lvt-eid="6c8040e78d"><div class="k" data-lvt-eid="23f4a203df">地點 VENUE</div><div class="v" data-lvt-eid="e42969e022">優雅客台北松江南京創業空間 (優雅客事務所)</div><div class="hint" data-lvt-eid="e58ab0eeb5">交通指引：捷運松江南京站步行可達</div></div>
+            </div>
+            <div class="info-row" data-lvt-eid="03675924c8">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" data-lvt-eid="fbd55dc945"><path d="M4 21V8l8-5 8 5v13" data-lvt-eid="654d3c7c5f"></path><path d="M9 21v-6h6v6M4 21h16" data-lvt-eid="d3892af311"></path></svg>
+              <div data-lvt-eid="2c9e2b8b37"><div class="k" data-lvt-eid="0a43f64911">地址 ADDRESS</div><div class="v" data-lvt-eid="f674c3d2b1">臺北市中山區南京東路二段101號9樓</div></div>
+            </div>
+          </div>
+          <p class="info-note" data-lvt-eid="214cca4088">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" data-lvt-eid="c1bd00ab20"><circle cx="12" cy="12" r="9" data-lvt-eid="e3f6d53465"></circle><path d="M12 8h.01M12 11v5" data-lvt-eid="a73efaf767"></path></svg>
+            建議提前 10 分鐘入場；表單送出後將顯示預約確認，主辦單位將於活動前與您聯繫確認席次。
+          </p>
+        </div>
+        <div class="signup" id="signup" data-lvt-eid="4ac0c91262">
+          <form id="signup-form" novalidate="" data-lvt-eid="f0462f58fc" data-works-form="bossread-0107">
+            <h3 data-lvt-eid="c1536db002">立即預約席次</h3>
+            <p class="sub" data-lvt-eid="7c2ad2de59">免費／專場席次登記 · 填寫以下資料，保留您的專屬席位</p>
+            <div class="form-grid" data-lvt-eid="ececb72366">
+              <div class="field" data-lvt-eid="a6275ad125"><label for="f-name" data-lvt-eid="856cad06a0">姓名<span class="req" data-lvt-eid="ebba9fdbb6">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" required="" placeholder="您的姓名" data-lvt-eid="ba9a588c1f"></div>
+              <div class="field" data-lvt-eid="124f5d6c00"><label for="f-tel" data-lvt-eid="7e7ffc859d">聯絡電話<span class="req" data-lvt-eid="dcc094a991">*</span></label><input id="f-tel" name="phone" type="tel" autocomplete="tel" required="" placeholder="09xx-xxx-xxx" data-lvt-eid="dc9ff88592"></div>
+              <div class="field full" data-lvt-eid="8e76a9a9dc"><label for="f-email" data-lvt-eid="c5abd242f9">電子郵件<span class="req" data-lvt-eid="cb945194b4">*</span></label><input id="f-email" name="email" type="email" autocomplete="email" required="" placeholder="name@example.com" data-lvt-eid="8fc826a0e5"></div>
+              <div class="field full" data-lvt-eid="ba9862a865"><label for="f-org" data-lvt-eid="2598d22db0">所屬產業／職稱</label><input id="f-org" name="org" type="text" autocomplete="organization-title" placeholder="例：科技業 · 業務經理" data-lvt-eid="b432fd5b13"></div>
+              <div class="field full" data-lvt-eid="09ed4b78a2"><label for="f-note" data-lvt-eid="c7a6ea3ace">備註提問</label><textarea id="f-note" name="note" placeholder="想先請教講師的問題，或任何需求" data-lvt-eid="33041b709c"></textarea></div>
+            </div>
+            <button class="btn btn-gold btn-lg" type="submit" data-lvt-eid="d1af2db1d1">立即送出報名</button>
+            <p class="privacy" data-lvt-eid="259012dd0e">您填寫的資料僅用於本場講座席次聯繫，不作其他用途。</p>
+          </form>
+          <div class="form-success" id="form-success" role="status" data-lvt-eid="46083bac9c">
+            <div class="ring" data-lvt-eid="b7532813c2"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" data-lvt-eid="a047e626ed"><path d="M4 12.5l5 5L20 6.5" data-lvt-eid="f18cd5de07"></path></svg></div>
+            <h4 data-lvt-eid="be71675750">報名已送出，席次預約成功！</h4>
+            <p data-lvt-eid="3a5a1e83be">感謝您的登記，我們已收到您的報名資料，<br data-lvt-eid="b631b0ae86">活動前將以您留下的聯絡方式與您確認。</p>
+            <div class="echo" id="success-echo" data-lvt-eid="e642242fda"></div>
+            <p style="margin-top:18px" data-lvt-eid="d4d89dc3c8"><button type="button" class="btn btn-ghost btn-sm" id="btn-again" data-lvt-eid="00589acc33">返回修改資料</button></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Section 6 · EDM & Poster Center -->
+  <section class="section edm-center" id="edm" data-lvt-eid="8b7e0368be">
+    <div class="wrap" data-lvt-eid="40d960d70f">
+      <div class="sec-head" data-lvt-eid="d78e5fc32d">
+        <p class="sec-kicker" data-lvt-eid="d63d74916c">EDM &amp; Poster Center</p>
+        <h2 class="sec-title" data-lvt-eid="2cf5f7b918">EDM 電子報 &amp; 海報雙重預覽中心</h2>
+        <p class="sec-sub" data-lvt-eid="1e0878e94b">銷售頁與 EDM 一次交付：左側為垂直視覺 EDM 海報，右側為可直接複製貼入發送系統的標準 Email HTML</p>
+      </div>
+      <div class="edm-grid" data-lvt-eid="62e1877a7b">
+        <div class="poster-box" data-lvt-eid="a916aa3c6b">
+          <div class="poster-frame" id="poster-frame" role="button" tabindex="0" aria-label="點擊放大檢視 EDM 海報" data-lvt-eid="f1b2f3822b">
+            <img src="images/img1.webp" alt="《高手都在用的行銷策略》活動 EDM 海報" data-lvt-eid="b349f080d5">
+          </div>
+          <div class="poster-cap" data-lvt-eid="a0062c4ee5">
+            <span data-lvt-eid="c05a4f2fb9">垂直視覺 EDM 海報 · 1536×2048</span>
+            <span class="zoom-hint" data-lvt-eid="5f790e6d10"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" data-lvt-eid="cb45651679"><circle cx="11" cy="11" r="7" data-lvt-eid="6587676149"></circle><path d="M21 21l-4.5-4.5M11 8v6M8 11h6" data-lvt-eid="fd88cdea3a"></path></svg>點擊放大 · 右鍵可另存下載</span>
+          </div>
+        </div>
+        <div class="edm-panel" data-lvt-eid="ed5943a3b5">
+          <div class="edm-toolbar" data-lvt-eid="70c534ff9a">
+            <span class="t" data-lvt-eid="1ca00ffbb5">HTML EDM 即時預覽 · 600px · Table / Inline-style</span>
+            <button class="btn btn-ghost btn-sm" id="btn-edm-mode-2" type="button" data-lvt-eid="596a5aa0a1">680px 容器檢視</button>
+            <button class="btn btn-gold btn-sm" id="btn-copy" type="button" data-lvt-eid="4324b30510">一鍵複製 EDM HTML 原始碼</button>
+          </div>
+          <div class="edm-stage" data-lvt-eid="fa8fd0c086">
+            <iframe id="edm-preview" title="EDM 電子報預覽" data-lvt-eid="67204bf5fd"></iframe>
+          </div>
+          <div class="edm-foot" data-lvt-eid="fdb1a3b7a4"><span class="copy-status" id="copy-status" data-lvt-eid="ddea1961d5"></span>相容主流 Email 用戶端：全部版面以 Table 與 Inline-style 撰寫，無外部 CSS／JS 依賴。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" data-lvt-eid="b049df6e19">
+  <div class="wrap" data-lvt-eid="a5020face8">
+    <span class="f-brand" data-lvt-eid="69de17ff3e">大樹教育顧問｜實戰行銷講座</span>
+    <span data-lvt-eid="04b89b9f1e">《高手都在用的行銷策略》· 116/01/07(四)14:00~15:00 · 優雅客台北松江南京創業空間</span>
+  </div>
+</footer>
+
+<!-- EDM full view overlay -->
+<div class="edm-mode" id="edm-mode" role="dialog" aria-modal="true" aria-label="EDM 電子報容器檢視" data-lvt-eid="7650856dcb">
+  <div class="edm-mode-bar" data-lvt-eid="5259ec2270">
+    <span class="t" data-lvt-eid="3a41cb8950">EDM 電子報檢視</span>
+    <span class="w" data-lvt-eid="5fa5a1f272">680px 容器 · 600px 電子報本體</span>
+    <button class="btn btn-gold btn-sm" id="btn-copy-2" type="button" data-lvt-eid="7d68696a9c">複製 EDM 原始碼</button>
+    <button class="btn btn-ghost btn-sm" id="btn-edm-close" type="button" data-lvt-eid="2e5f4b467e">返回銷售頁 ✕</button>
+  </div>
+  <div class="edm-mode-scroll" data-lvt-eid="d1f2fa219b">
+    <iframe id="edm-mode-frame" title="EDM 電子報 680px 容器預覽" data-lvt-eid="a8e3bf3c87"></iframe>
+  </div>
+</div>
+
+<!-- Poster lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="EDM 海報放大檢視" data-lvt-eid="167ae768f7">
+  <button class="close" id="lightbox-close" type="button" aria-label="關閉" data-lvt-eid="9ba867e64c">✕</button>
+  <img src="images/img1.webp" alt="《高手都在用的行銷策略》活動 EDM 海報（放大）" data-lvt-eid="aa18ce7253">
+  <p class="dl" data-lvt-eid="d8dee15004">點擊任意處關閉 · 於圖片上按右鍵可另存下載</p>
+</div>
+
+<!-- EDM source: standard 600px table-based email HTML, inline styles only -->
+<script type="text/plain" id="edm-source"><!DOCTYPE html>
+<html lang="zh-Hant-TW" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>《高手都在用的行銷策略》｜實戰行銷專題講座</title>
+</head>
+<body style="margin:0;padding:0;background-color:#050609;">
+<div style="display:none;max-height:0;overflow:hidden;">讀懂客戶心理，運用溝通與影響力提升銷售力｜116/01/07(四)14:00~15:00</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#050609;">
+<tr><td align="center" style="padding:24px 10px;">
+<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:100%;background-color:#0B0D11;">
+<tr><td style="border:1px solid rgba(212,175,55,0.35);">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+
+<tr><td style="font-size:0;line-height:0;">
+<img src="images/img3.webp" width="598" alt="大樹教育顧問創辦人形象照" style="display:block;width:100%;max-width:598px;height:auto;border:0;">
+</td></tr>
+
+<tr><td style="padding:34px 36px 8px 36px;font-family:'Noto Serif TC','PMingLiU',serif;">
+<p style="margin:0 0 16px 0;"><span style="display:inline-block;border:1px solid rgba(212,175,55,0.45);color:#D4AF37;font-size:12px;letter-spacing:2px;padding:6px 14px;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;">EXECUTIVE SALES SEMINAR · 實戰行銷專題講座</span></p>
+<h1 style="margin:0;color:#F5F2EB;font-size:32px;line-height:1.3;font-weight:700;font-family:'Noto Serif TC','PMingLiU',serif;">《高手都在用的行銷策略》</h1>
+<p style="margin:14px 0 0 0;color:#D4AF37;font-size:17px;line-height:1.6;font-family:'Noto Serif TC','PMingLiU',serif;">讀懂客戶心理，運用溝通與影響力提升銷售力</p>
+<p style="margin:14px 0 0 0;color:#A3ACB9;font-size:14px;line-height:1.8;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;">為什麼頂尖業務不靠話術推銷，客戶卻主動買單？從底層心理驅動力到高維影響力，60 分鐘拆解可複製的成交系統。</p>
+</td></tr>
+
+<tr><td style="padding:26px 36px 0 36px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid rgba(212,175,55,0.35);border-bottom:1px solid rgba(212,175,55,0.35);">
+<tr>
+<td style="padding:14px 0;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;font-size:13px;color:#F5F2EB;line-height:1.7;"><span style="color:#D4AF37;letter-spacing:2px;font-size:11px;">日期 DATE</span><br>116/01/07(四)14:00~15:00</td>
+<td width="20"></td>
+<td style="padding:14px 0;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;font-size:13px;color:#F5F2EB;line-height:1.7;"><span style="color:#D4AF37;letter-spacing:2px;font-size:11px;">地點 VENUE</span><br>優雅客台北松江南京創業空間</td>
+</tr>
+</table>
+</td></tr>
+
+<tr><td style="padding:32px 36px 6px 36px;">
+<p style="margin:0;color:#D4AF37;font-size:12px;letter-spacing:4px;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;">CURRICULUM 02–06</p>
+<h2 style="margin:8px 0 0 0;color:#F5F2EB;font-size:22px;line-height:1.4;font-weight:700;font-family:'Noto Serif TC','PMingLiU',serif;">【講座大綱】五維度建構高轉化銷售系統</h2>
+</td></tr>
+
+<tr><td style="padding:10px 36px 0 36px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;">
+<tr><td width="64" valign="top" style="padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.10);color:#D4AF37;font-size:30px;font-weight:700;font-style:italic;font-family:Georgia,'Noto Serif TC',serif;line-height:1.1;">02</td>
+<td valign="top" style="padding:16px 0 16px 14px;border-bottom:1px solid rgba(255,255,255,0.10);"><p style="margin:0;color:#F5F2EB;font-size:17px;font-weight:700;font-family:'Noto Serif TC','PMingLiU',serif;">兩種驅動力</p><p style="margin:6px 0 0 0;color:#A3ACB9;font-size:13px;line-height:1.8;">解析客戶決策底層的「追求快樂」與「逃避痛苦」雙核心引擎，精準觸發購買動機。</p></td></tr>
+<tr><td width="64" valign="top" style="padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.10);color:#D4AF37;font-size:30px;font-weight:700;font-style:italic;font-family:Georgia,'Noto Serif TC',serif;line-height:1.1;">03</td>
+<td valign="top" style="padding:16px 0 16px 14px;border-bottom:1px solid rgba(255,255,255,0.10);"><p style="margin:0;color:#F5F2EB;font-size:17px;font-weight:700;font-family:'Noto Serif TC','PMingLiU',serif;">三種溝通類型</p><p style="margin:6px 0 0 0;color:#A3ACB9;font-size:13px;line-height:1.8;">拆解視覺型、聽覺型、感覺型客戶的接收頻道，用對方聽得懂的語言瞬間建立信任。</p></td></tr>
+<tr><td width="64" valign="top" style="padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.10);color:#D4AF37;font-size:30px;font-weight:700;font-style:italic;font-family:Georgia,'Noto Serif TC',serif;line-height:1.1;">04</td>
+<td valign="top" style="padding:16px 0 16px 14px;border-bottom:1px solid rgba(255,255,255,0.10);"><p style="margin:0;color:#F5F2EB;font-size:17px;font-weight:700;font-family:'Noto Serif TC','PMingLiU',serif;">四種習性類型</p><p style="margin:6px 0 0 0;color:#A3ACB9;font-size:13px;line-height:1.8;">洞悉不同決策習性與行為風格，識破客戶沒說出口的顧慮與抗拒點。</p></td></tr>
+<tr><td width="64" valign="top" style="padding:16px 0;border-bottom:1px solid rgba(255,255,255,0.10);color:#D4AF37;font-size:30px;font-weight:700;font-style:italic;font-family:Georgia,'Noto Serif TC',serif;line-height:1.1;">05</td>
+<td valign="top" style="padding:16px 0 16px 14px;border-bottom:1px solid rgba(255,255,255,0.10);"><p style="margin:0;color:#F5F2EB;font-size:17px;font-weight:700;font-family:'Noto Serif TC','PMingLiU',serif;">五個銷售策略</p><p style="margin:6px 0 0 0;color:#A3ACB9;font-size:13px;line-height:1.8;">從破冰提問、價值錨定到異議化解的五步實戰推進策略，全面拉升成交率。</p></td></tr>
+<tr><td width="64" valign="top" style="padding:16px 0;color:#D4AF37;font-size:30px;font-weight:700;font-style:italic;font-family:Georgia,'Noto Serif TC',serif;line-height:1.1;">06</td>
+<td valign="top" style="padding:16px 0 16px 14px;"><p style="margin:0;color:#F5F2EB;font-size:17px;font-weight:700;font-family:'Noto Serif TC','PMingLiU',serif;">六個影響力</p><p style="margin:6px 0 0 0;color:#A3ACB9;font-size:13px;line-height:1.8;">活用心理學六大影響力原則，在商務談判與日常溝通中建立長期且深遠的說服力。</p></td></tr>
+</table>
+</td></tr>
+
+<tr><td style="padding:30px 36px 0 36px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0F141C;border:1px solid rgba(212,175,55,0.30);">
+<tr><td style="padding:26px 28px;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;">
+<p style="margin:0;color:#D4AF37;font-size:12px;letter-spacing:4px;">THE SPEAKER</p>
+<h2 style="margin:8px 0 14px 0;color:#F5F2EB;font-size:20px;line-height:1.4;font-weight:700;font-family:'Noto Serif TC','PMingLiU',serif;">【講師介紹】</h2>
+<p style="margin:0;color:#F5F2EB;font-size:14px;line-height:2.0;">• 大樹教育顧問 創辦人<br>• 海餅乾俱樂部 創辦人<br>• 大台南南區 執行董事</p>
+<p style="margin:12px 0 0 0;color:#A3ACB9;font-size:13px;line-height:1.9;">• 演說資歷：投入培訓界超過26年，演講場次逾6,000場，受眾超過十萬人，足跡遍及台灣與各地。</p>
+<p style="margin:10px 0 0 0;color:#A3ACB9;font-size:13px;line-height:1.9;">• 授課與分享主題：人際關係、情緒管理、擁有自信、激發潛能、有效溝通、個人成長以及AI應用與品德教育等。</p>
+</td></tr>
+</table>
+</td></tr>
+
+<tr><td style="padding:26px 36px 0 36px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border:1px solid rgba(212,175,55,0.30);">
+<tr><td style="padding:22px 28px;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;">
+<h2 style="margin:0 0 12px 0;color:#D4AF37;font-size:18px;font-weight:700;font-family:'Noto Serif TC','PMingLiU',serif;">【活動資訊】</h2>
+<p style="margin:0;color:#F5F2EB;font-size:14px;line-height:2.0;">時間：116/01/07(四)14:00~15:00<br>地點：優雅客台北松江南京創業空間 (優雅客事務所)<br>地址：臺北市中山區南京東路二段101號9樓</p>
+<p style="margin:8px 0 0 0;color:#A3ACB9;font-size:12px;">交通指引：捷運松江南京站步行可達</p>
+</td></tr>
+</table>
+</td></tr>
+
+<tr><td align="center" style="padding:32px 36px 10px 36px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td align="center" bgcolor="#D4AF37" style="background-color:#D4AF37;">
+<a href="#signup" style="display:inline-block;padding:15px 52px;color:#14100A;font-size:16px;font-weight:700;letter-spacing:2px;text-decoration:none;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;">立即點擊報名</a>
+</td></tr></table>
+<p style="margin:14px 0 0 0;color:#A3ACB9;font-size:12px;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;">免費／專場席次登記 · 席次有限，敬請提早預約</p>
+</td></tr>
+
+<tr><td style="padding:22px 36px 30px 36px;border-top:1px solid rgba(212,175,55,0.25);">
+<p style="margin:0;text-align:center;color:#A3ACB9;font-size:12px;letter-spacing:1px;font-family:'Noto Sans TC','Microsoft JhengHei',sans-serif;">大樹教育顧問｜實戰行銷講座</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</td></tr>
+</table>
+<script src="/static/works-form.js" defer></script>
+</body>
+</html></script>
+
+<script>
+(function(){
+  "use strict";
+  var edmSource = document.getElementById('edm-source').textContent;
+
+  /* --- EDM previews (srcdoc keeps the email fully sandboxed from page CSS) --- */
+  var preview = document.getElementById('edm-preview');
+  var modeFrame = document.getElementById('edm-mode-frame');
+  function autosize(frame){
+    try{
+      var doc = frame.contentDocument;
+      if(doc && doc.body){
+        var h = Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight);
+        frame.style.height = (h + 24) + 'px';
+      }
+    }catch(e){/* keep default height */}
+  }
+  preview.addEventListener('load', function(){ autosize(preview); });
+  modeFrame.addEventListener('load', function(){ autosize(modeFrame); });
+  preview.srcdoc = edmSource;
+
+  /* --- copy EDM source --- */
+  function copyEdm(btn){
+    var status = document.getElementById('copy-status');
+    function ok(){
+      var old = btn.textContent;
+      btn.textContent = '✓ 已複製到剪貼簿';
+      if(status) status.textContent = 'EDM HTML 原始碼已複製，可直接貼入電子報發送系統。 ';
+      setTimeout(function(){ btn.textContent = old; }, 2600);
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = edmSource; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); ok(); }catch(e){ if(status) status.textContent='複製失敗，請手動選取原始碼。'; }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(edmSource).then(ok, fallback);
+    }else{ fallback(); }
+  }
+  document.getElementById('btn-copy').addEventListener('click', function(){ copyEdm(this); });
+  document.getElementById('btn-copy-2').addEventListener('click', function(){ copyEdm(this); });
+
+  /* --- EDM 680px container mode --- */
+  var mode = document.getElementById('edm-mode');
+  function openMode(){
+    mode.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    if(!modeFrame.srcdoc){ modeFrame.srcdoc = edmSource; }
+    else{ autosize(modeFrame); }
+  }
+  function closeMode(){
+    mode.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.getElementById('btn-edm-mode').addEventListener('click', openMode);
+  document.getElementById('btn-edm-mode-2').addEventListener('click', openMode);
+  document.getElementById('btn-edm-close').addEventListener('click', closeMode);
+
+  /* --- poster lightbox --- */
+  var lightbox = document.getElementById('lightbox');
+  var posterFrame = document.getElementById('poster-frame');
+  function openLightbox(){ lightbox.classList.add('open'); document.body.style.overflow='hidden'; }
+  function closeLightbox(){ lightbox.classList.remove('open'); if(!mode.classList.contains('open')) document.body.style.overflow=''; }
+  posterFrame.addEventListener('click', openLightbox);
+  posterFrame.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); openLightbox(); } });
+  lightbox.addEventListener('click', closeLightbox);
+  document.getElementById('lightbox-close').addEventListener('click', function(e){ e.stopPropagation(); closeLightbox(); });
+
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeLightbox(); closeMode(); }
+  });
+
+  /* --- signup form --- */
+  var form = document.getElementById('signup-form');
+  var success = document.getElementById('form-success');
+  var echo = document.getElementById('success-echo');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('f-name');
+    var tel = document.getElementById('f-tel');
+    var email = document.getElementById('f-email');
+    var required = [name, tel, email];
+    var firstBad = null;
+    required.forEach(function(f){
+      var bad = !f.value.trim() || (f===email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.value.trim()));
+      f.style.borderColor = bad ? 'var(--error)' : '';
+      if(bad && !firstBad) firstBad = f;
+    });
+    if(firstBad){ firstBad.focus(); return; }
+    echo.innerHTML = '';
+    var lines = [
+      ['姓名', name.value.trim()],
+      ['聯絡電話', tel.value.trim()],
+      ['電子郵件', email.value.trim()],
+      ['場次', '116/01/07(四)14:00~15:00']
+    ];
+    lines.forEach(function(pair){
+      var row = document.createElement('div');
+      var k = document.createElement('span');
+      k.textContent = pair[0] + '：';
+      k.style.color = 'var(--accent)';
+      var v = document.createElement('span');
+      v.textContent = pair[1];
+      row.appendChild(k); row.appendChild(v);
+      echo.appendChild(row);
+    });
+    form.style.display = 'none';
+    success.classList.add('show');
+    success.scrollIntoView({behavior:'smooth', block:'center'});
+  });
+  document.getElementById('btn-again').addEventListener('click', function(){
+    success.classList.remove('show');
+    form.style.display = '';
+  });
+})();
+</script>
+
+</body></html>
